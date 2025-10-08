@@ -1,0 +1,86 @@
+
+.header{
+    width: 65%;
+    max-width: 700px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(212, 88, 156, 0.5)  ;
+    border-radius: 40px;
+    box-shadow: 0 0 30px rgba(245, 180, 221, 0.5);
+    gap: 12px;
+}
+
+/* ОБЬЯЗВТЕЛЬНО поставить  height: 100vh;если надо разместить в центр */
+.block{
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    margin: 0%;
+    background-image: url(fon6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    background-position: center;    
+}
+.headerText, .container{    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-size: 30px;
+    background: linear-gradient(to left, #C95792, #3D365C);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+
+.inputText{
+    padding: 10px;
+    width: 50%;
+    border: none;
+}
+
+.btn{
+    background-color:#6FA4AF;
+    padding: 10px;
+    border: none;
+    color: #032943;
+}
+
+.toDoContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+}
+
+.item{
+    color: #032943;
+    list-style: none;
+    background-color: #6FA4AF;
+    width: 57%;
+    height: 40px;
+    text-align: center;  
+}
+
+.itemDone{
+    background-color: #C562AF;
+    text-decoration: line-through;
+    color: #2d0111;
+    transition: all 2s ease;
+}
+@media(max-width: 800px){
+    h1{
+        font-size: 24px;
+    }
+}
+
+@media(max-width: 500px){
+    h1{
+        font-size: 20px;
+    }
+}
