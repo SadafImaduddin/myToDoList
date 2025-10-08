@@ -9,7 +9,7 @@
     gap: 12px;
 }
 
-/* ОБЬЯЗВТЕЛЬНО поставить  height: 100vh;если надо разместить в центр */
+
 .block{
     height: 100vh; 
     display: flex;
